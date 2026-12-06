@@ -2,14 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.providentspace.com/</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.providentspace.com/privacy.html</loc>
-    <priority>0.5</priority>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.providentspace.com/terms.html</loc>
-    <priority>0.5</priority>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.providentspace.com/blog/sohna-road-gurgaon-property-guide.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.providentspace.com/blog/mg-road-gurgaon-property-guide.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.providentspace.com/blog/golf-course-extension-road-gurgaon-property-guide.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.providentspace.com/blog/dwarka-expressway-gurgaon-property-guide.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.providentspace.com/blog/new-gurgaon-property-guide.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
